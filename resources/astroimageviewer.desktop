@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=AstroImageViewer
+GenericName=Astronomical Image Viewer
+Comment=View and adjust FITS and XISF astronomical images
+Exec=AstroImageViewer %f
+Icon=astroimageviewer
+Terminal=false
+Categories=Graphics;Viewer;Science;Astronomy;
+MimeType=image/fits;application/fits;
+StartupNotify=true
